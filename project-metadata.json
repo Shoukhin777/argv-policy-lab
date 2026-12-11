@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "argv-policy-lab",
+  "title": "Argument Vector Policy Lab",
+  "summary": "Evaluate structured argument vectors against an explicit finite allowlist of exact argument sequences with per-rule approval requirements.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py input.json",
+    "inputs": "Rules containing unique IDs, exact nonempty argv arrays and approval-required booleans; a requested argv and boolean approval observation.",
+    "outputs": "Deny-by-default policy decision, reason code and matching rule ID, without echoing command arguments.",
+    "documentation": "README.md",
+    "limitations": "Educational pure policy decision only. Does not execute, resolve or validate executable identity, trust approval claims, prevent symlink races, shell injection in downstream systems or establish a security boundary. Actual brokers must independently authenticate approval, pin executable identity, constrain environment and avoid shell execution."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "automation",
+    "policy-engine",
+    "command-safety",
+    "ai-agents",
+    "security",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Automation",
+    "#PolicyEngine",
+    "#CommandSafety",
+    "#AiAgents",
+    "#Security",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Evaluate structured argument vectors against an explicit finite allowlist of exact argument sequences with per-rule approval requirements. Inputs: Rules containing unique IDs, exact nonempty argv arrays and approval-required booleans; a requested argv and boolean approval observation. Outputs: Deny-by-default policy decision, reason code and matching rule ID, without echoing command arguments. Limits: Educational pure policy decision only. Does not execute, resolve or validate executable identity, trust approval claims, prevent symlink races, shell injection in downstream systems or establish a security boundary. Actual brokers must independently authenticate approval, pin executable identity, constrain environment and avoid shell execution.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or standardized tool schema"
+}
